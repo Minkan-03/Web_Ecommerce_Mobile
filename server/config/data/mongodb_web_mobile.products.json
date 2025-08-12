@@ -1,0 +1,904 @@
+[{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce4c"
+  },
+  "name": "iPhone 12 Pro Max 128GB",
+  "price": 31990000,
+  "salePrice": 30000000,
+  "type": "iphone",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/213033/iphone-12-pro-max-xanh-duong-new-600x600-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce4d"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon",
+      "createdAt": {
+        "$date": "2024-10-09T04:20:30.474Z"
+      },
+      "updatedAt": {
+        "$date": "2024-10-09T04:20:30.474Z"
+      }
+    },
+    {
+      "name": "string",
+      "comment": "string",
+      "_id": {
+        "$oid": "6706c5af298ec8920dedd3a5"
+      },
+      "createdAt": {
+        "$date": "2024-10-09T18:04:31.147Z"
+      },
+      "updatedAt": {
+        "$date": "2024-10-09T18:04:31.147Z"
+      }
+    },
+    {
+      "name": "Ngon",
+      "comment": "Ngon",
+      "star": 5,
+      "_id": {
+        "$oid": "6706c62e67b80c9dee0bdfa1"
+      },
+      "createdAt": {
+        "$date": "2024-10-09T18:06:38.283Z"
+      },
+      "updatedAt": {
+        "$date": "2024-10-09T18:06:38.283Z"
+      }
+    }
+  ],
+  "comments": [
+    {
+      "_id": {
+        "$oid": "6706c7090e5faf14b7ad3453"
+      },
+      "replies": []
+    },
+    {
+      "_id": {
+        "$oid": "6706048e9da43ef8d331764b"
+      },
+      "replies": [
+        {
+          "content": "Ngon",
+          "isAdmin": false,
+          "nameUser": "nguyenxuanchinh20033@gmail.com",
+          "byUser": {
+            "$oid": "6706c9a1f16c8cb32c2892ca"
+          },
+          "_id": {
+            "$oid": "6706ca0af16c8cb32c289300"
+          }
+        },
+        {
+          "content": "This product is amazing!",
+          "isAdmin": false,
+          "nameUser": "user@example.com",
+          "byUser": {
+            "$oid": "6706c9a1f16c8cb32c2892ca"
+          },
+          "_id": {
+            "$oid": "6706cac1b508782b636d6a18"
+          }
+        }
+      ]
+    },
+    {
+      "_id": {
+        "$oid": "670604949da43ef8d3317650"
+      },
+      "replies": []
+    },
+    {
+      "_id": {
+        "$oid": "670604959da43ef8d3317656"
+      },
+      "replies": []
+    },
+    {
+      "_id": {
+        "$oid": "670604959da43ef8d331765d"
+      },
+      "replies": []
+    },
+    {
+      "_id": {
+        "$oid": "670604959da43ef8d3317665"
+      },
+      "replies": []
+    },
+    {
+      "_id": {
+        "$oid": "670604959da43ef8d331766e"
+      },
+      "replies": []
+    }
+  ],
+  "__v": 11,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.824Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-09T18:26:09.238Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce4e"
+  },
+  "name": "iPhone XR 128GB",
+  "price": 12990000,
+  "salePrice": 11000000,
+  "type": "iphone",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/191483/iphone-xr-128gb-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce4f"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.825Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.825Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce50"
+  },
+  "name": "Samsung Galaxy S21 Ultra 5G 128GB",
+  "price": 30990000,
+  "salePrice": 29000000,
+  "type": "samsung",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/226316/samsung-galaxy-s21-ultra-bac-600x600-1-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce51"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.825Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.825Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce52"
+  },
+  "name": "Samsung Galaxy Note 10+",
+  "price": 16990000,
+  "salePrice": 15000000,
+  "type": "samsung",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/206176/samsung-galaxy-note-10-plus-silver-new-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce53"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon",
+      "createdAt": {
+        "$date": "2024-10-07T17:58:11.149Z"
+      },
+      "updatedAt": {
+        "$date": "2024-10-07T17:58:11.149Z"
+      }
+    },
+    {
+      "name": "string",
+      "comment": "string",
+      "_id": {
+        "$oid": "670421339b8af8b9e93a46fe"
+      },
+      "createdAt": {
+        "$date": "2024-10-07T17:58:11.150Z"
+      },
+      "updatedAt": {
+        "$date": "2024-10-07T17:58:11.150Z"
+      }
+    }
+  ],
+  "comments": [
+    {
+      "_id": {
+        "$oid": "67042197fd4af4faba32bea0"
+      },
+      "replies": []
+    }
+  ],
+  "__v": 2,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.825Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-07T17:59:51.677Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce54"
+  },
+  "name": "OPPO Reno5",
+  "price": 8990000,
+  "salePrice": 8000000,
+  "type": "oppo",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/220438/oppo-reno5-trang-600x600-1-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce55"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.825Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.825Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce56"
+  },
+  "name": "OPPO A15",
+  "price": 3990000,
+  "salePrice": 3000000,
+  "type": "oppo",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/229885/oppo-a15-black-600x600-2-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce57"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce58"
+  },
+  "name": "Vivo Y51",
+  "price": 5590000,
+  "salePrice": 5300000,
+  "type": "vivo",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce59"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce5a"
+  },
+  "name": "Vivo V20",
+  "price": 7790000,
+  "salePrice": 7780000,
+  "type": "vivo",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/232614/vivov202021den-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce5b"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce5c"
+  },
+  "name": "Xiaomi Redmi Note 10 (6GB/128GB)",
+  "price": 4690000,
+  "salePrice": 4680000,
+  "type": "xiaomi",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/222758/xiaomi-redmi-note-10-thumb-green-600x600-1-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce5d"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce5e"
+  },
+  "name": "Xiaomi Mi 11 5G",
+  "price": 21990000,
+  "salePrice": 21880000,
+  "type": "xiaomi",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/226264/xiaomi-mi-11-xanhduong-600x600-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce5f"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce60"
+  },
+  "name": "Realme 7 Pro",
+  "price": 8490000,
+  "salePrice": 8000000,
+  "type": "realme",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/227689/realme-7-pro-bac-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce61"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce62"
+  },
+  "name": "Realme C3 (3GB/32GB)",
+  "price": 2790000,
+  "salePrice": 2790000,
+  "type": "realme",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/218361/realme-c3-do-600x600-1-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce63"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce64"
+  },
+  "name": "Vsmart Aris Pro",
+  "price": 7490000,
+  "salePrice": 7000000,
+  "type": "vsmart",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/228531/vsmart-aris-pro-green-600jpg-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce65"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.826Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce66"
+  },
+  "name": "Vsmart Star 4 (3GB/32GB)",
+  "price": 2290000,
+  "salePrice": 2000000,
+  "type": "vsmart",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/225158/vsmart-start-3gb-den-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce67"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.827Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.827Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce68"
+  },
+  "name": "Samsung Galaxy A52 5G",
+  "price": 2590000,
+  "salePrice": 2000000,
+  "type": "samsung",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/235440/samsung-galaxy-a52-5g-thumb-black-600x600-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce69"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.827Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.827Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce6a"
+  },
+  "name": "iPhone SE 64GB ",
+  "price": 11490000,
+  "salePrice": 11000000,
+  "type": "iphone",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/230410/iphone-se-2020-trang-600x600-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce6b"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.830Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.830Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce6c"
+  },
+  "name": "iPhone 12 256GB",
+  "price": 25490000,
+  "salePrice": 23000000,
+  "type": "iphone",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/230410/iphone-se-2020-trang-600x600-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce6d"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.830Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.830Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce6e"
+  },
+  "name": "iPhone 12 mini 128GB",
+  "price": 17490000,
+  "salePrice": 15000000,
+  "type": "iphone",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/228741/iphone-mini-do-new-600x600-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce6f"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.830Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.830Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce70"
+  },
+  "name": "Samsung Galaxy A32",
+  "price": 6490000,
+  "salePrice": 6000000,
+  "type": "samsung",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/234315/samsung-galaxy-a32-4g-thumb-tim-600x600-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce71"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.830Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.830Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce72"
+  },
+  "name": "Samsung Galaxy M51",
+  "price": 8990000,
+  "salePrice": 8000000,
+  "type": "samsung",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/217536/samsung-galaxy-m51-trang-new-600x600-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce73"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.831Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.831Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce74"
+  },
+  "name": "Xiaomi Redmi Note 10 (6GB/128GB)",
+  "price": 5000000,
+  "salePrice": 5000000,
+  "type": "xiaomi",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/222758/xiaomi-redmi-note-10-thumb-green-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce75"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.831Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.831Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce76"
+  },
+  "name": "Xiaomi Mi 11 Lite",
+  "price": 7900000,
+  "salePrice": 7000000,
+  "type": "xiaomi",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/233241/xiaomi-mi-11-lite-4g-blue-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce77"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.831Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.831Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6702a2f3071bfb8491b5ce78"
+  },
+  "name": "Xiaomi Redmi Note 9S",
+  "price": 5600000,
+  "salePrice": 5000000,
+  "type": "xiaomi",
+  "image": "https://cdn.tgdd.vn/Products/Images/42/214924/xiaomi-redmi-note-9s-xanh-new-600x600-600x600.jpg",
+  "rating": 5,
+  "numReviews": 1,
+  "reviews": [
+    {
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce79"
+      },
+      "name": "Quản lý",
+      "star": 5,
+      "comment": "ngon"
+    }
+  ],
+  "comments": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-10-06T14:47:15.831Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-06T14:47:15.831Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6706d1a05172c6640e801dae"
+  },
+  "name": "Iphone 16 Pro Max",
+  "price": 1000000,
+  "salePrice": 10000,
+  "type": "iphone",
+  "image": "https://res.cloudinary.com/dfei3x4vk/image/upload/v1728500127/ctdqihosplseyp0j8ilo.png",
+  "amount": 1000,
+  "cloudinary_id": "ctdqihosplseyp0j8ilo",
+  "rating": 0,
+  "os": "string",
+  "ram": "string",
+  "battery": "string",
+  "rom": "string",
+  "camera": "string",
+  "special": "string",
+  "design": "string",
+  "screen": "string",
+  "reviews": [],
+  "comments": [],
+  "createdAt": {
+    "$date": "2024-10-09T18:55:28.362Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-09T18:55:28.362Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6706d20360fe12daccbf3a13"
+  },
+  "name": "Iphone 16 Pro Max",
+  "price": 1000000,
+  "salePrice": 10000,
+  "type": "iphone",
+  "image": "https://res.cloudinary.com/dfei3x4vk/image/upload/v1728500226/ynmyswlwe2hxelgwskf7.png",
+  "amount": 1000,
+  "cloudinary_id": "ynmyswlwe2hxelgwskf7",
+  "rating": 0,
+  "os": "string",
+  "ram": "string",
+  "battery": "string",
+  "rom": "string",
+  "camera": "string",
+  "special": "string",
+  "design": "string",
+  "screen": "string",
+  "reviews": [],
+  "comments": [],
+  "createdAt": {
+    "$date": "2024-10-09T18:57:07.206Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-09T18:57:07.206Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6706d2b93ea11399122cd600"
+  },
+  "name": "string123123",
+  "price": 1231230,
+  "salePrice": 1231230,
+  "type": "string",
+  "image": "https://res.cloudinary.com/dfei3x4vk/image/upload/v1728500409/rtlvykvgtqdkal1bpjm4.png",
+  "amount": 123123,
+  "cloudinary_id": "rtlvykvgtqdkal1bpjm4",
+  "rating": 0,
+  "os": "string123",
+  "ram": "string123",
+  "battery": "string",
+  "rom": "string",
+  "camera": "string",
+  "special": "string",
+  "design": "string",
+  "screen": "string",
+  "reviews": [],
+  "comments": [],
+  "createdAt": {
+    "$date": "2024-10-09T19:00:09.545Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-09T19:00:09.545Z"
+  },
+  "__v": 0
+}]

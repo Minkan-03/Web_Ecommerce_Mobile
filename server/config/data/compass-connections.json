@@ -1,0 +1,63 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "5b5be661-9597-4c64-96d4-58e42975dd6c",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1726993909113"
+        }
+      },
+      "favorite": {
+        "name": "localhost:27017"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/shopping",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjowLCJzdGF0ZSI6W119"
+        }
+      }
+    },
+    {
+      "id": "931634a6-97d3-472c-9b80-7a11e400d293",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1728225142315"
+        }
+      },
+      "favorite": {
+        "name": "localhost:27017"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/mongodb_web_mobile",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjowLCJzdGF0ZSI6W119"
+        }
+      }
+    },
+    {
+      "id": "d2f05a70-8b8f-43c8-a1a2-528ca350000e",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1728953117986"
+        }
+      },
+      "favorite": {
+        "name": "Mongo Web Mobile",
+        "color": "color6"
+      },
+      "savedConnectionType": "favorite",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/mongodb_web_mobile",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjowLCJzdGF0ZSI6W119"
+        }
+      }
+    }
+  ]
+}

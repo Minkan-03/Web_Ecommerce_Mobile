@@ -1,0 +1,10 @@
+version: "1.0"
+
+services:
+  mongodb:
+    container_name: mongodb_web_mobile
+    image: mongo:latest
+    environment:
+      - MONGODB_DATABASE=mongodb_web_mobile
+    ports:
+      - 27017:27017

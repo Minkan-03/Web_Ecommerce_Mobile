@@ -1,0 +1,83 @@
+
+.signup-page{
+    position: absolute;
+    width: 500px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,5%);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 1rem;
+}
+.signup-page input{
+    width: 100%;
+    outline: none;
+    border: 1px solid #eee;
+    padding: .8rem 1.5rem;
+    margin: 1rem;
+    font-size: 15px;
+}
+.signup-page input[type="submit"] {
+    background: #d70018;
+    color: white;
+    max-width: 250px;
+
+    cursor: pointer;
+}
+
+
+@media screen and (max-width: 800px){
+    #signup{
+        padding: 1rem;
+    }
+    .signup-page{
+        position: relative;
+        width: 100%;
+        padding: 1rem;
+    }
+    .form-order{
+        padding: 1rem;
+    }
+    .signup-page input, textarea{
+        margin: 8px 0;
+    }
+    .signup-page textarea{
+        margin:10px 0;
+    }
+}
+@media screen and (max-width: 500px){
+    .form-signup input{
+        font-size: 16px;
+    }
+}
+
+.signup-page input {
+    width: 100%;
+    outline: none;
+    border: 1px solid #ccc;
+    padding: .8rem 1.5rem;
+    margin: 1rem;
+    font-size: 15px;
+    border-radius: 8px; /* Thêm bo góc */
+    transition: border-color 0.3s ease; /* Thêm hiệu ứng chuyển màu viền */
+}
+
+.signup-page input:focus {
+    border-color: #d70018; /* Đổi màu viền khi focus */
+}
+
+.signup-page input[type="submit"] {
+    background: #777;
+    color: white;
+    max-width: 250px;
+    cursor: pointer;
+    border-radius: 8px; /* Thêm bo góc */
+    transition: background 0.3s ease; /* Thêm hiệu ứng chuyển màu nền khi hover */
+}
+
+.signup-page input[type="submit"]:hover {
+    background: #444; /* Đổi màu nền khi hover thành màu đậm hơn */
+}

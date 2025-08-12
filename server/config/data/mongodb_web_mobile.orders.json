@@ -1,0 +1,185 @@
+[{
+  "_id": {
+    "$oid": "6705f9d1343d4ce2bdc1c843"
+  },
+  "order_code": "LN8H4Q",
+  "cancelOrder": true,
+  "orderItems": [],
+  "shippingAddress": {
+    "province": "",
+    "district": "",
+    "ward": "",
+    "detail": "",
+    "name": "",
+    "phone": ""
+  },
+  "status": "shipping",
+  "createdAt": {
+    "$date": "2024-10-09T03:34:41.549Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-10T01:04:22.743Z"
+  },
+  "__v": 0,
+  "token": "7bf88614-867d-11ef-842e-4ae77f1f7479"
+},
+{
+  "_id": {
+    "$oid": "6706da160a1d490056e813e6"
+  },
+  "order_code": "LN8H3E",
+  "cancelOrder": true,
+  "orderItems": [
+    {
+      "name": "iPhone 12 Pro Max 128GB",
+      "qty": "1",
+      "image": "https://cdn.tgdd.vn/Products/Images/42/213033/iphone-12-pro-max-xanh-duong-new-600x600-600x600.jpg",
+      "salePrice": 30000000,
+      "_id": {
+        "$oid": "6702b5d7cd4121bdf51d0e41"
+      }
+    },
+    {
+      "name": "iPhone 12 Pro Max 128GB",
+      "qty": "1",
+      "image": "https://cdn.tgdd.vn/Products/Images/42/213033/iphone-12-pro-max-xanh-duong-new-600x600-600x600.jpg",
+      "salePrice": 30000000,
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce4c"
+      }
+    },
+    {
+      "name": "iPhone XR 128GB",
+      "qty": "2",
+      "image": "https://cdn.tgdd.vn/Products/Images/42/191483/iphone-xr-128gb-600x600.jpg",
+      "salePrice": 11000000,
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce4e"
+      }
+    },
+    {
+      "name": "Xiaomi Mi 11 5G",
+      "qty": "3",
+      "image": "https://cdn.tgdd.vn/Products/Images/42/226264/xiaomi-mi-11-xanhduong-600x600-600x600.jpg",
+      "salePrice": 21880000,
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce5e"
+      }
+    }
+  ],
+  "shippingAddress": {
+    "province": "Hồ Chí Minh",
+    "district": "Quận / Huyện",
+    "ward": "Phường / Xã",
+    "detail": "Ha Noi",
+    "name": "Nguyn van A",
+    "phone": "0987654321"
+  },
+  "paymentMethod": "payLater",
+  "name": "nguyenxuanchinh20033@gmail.com",
+  "status": "shipping",
+  "totalPrice": 147640000,
+  "user": {
+    "$oid": "6706c9a1f16c8cb32c2892ca"
+  },
+  "createdAt": {
+    "$date": "2024-10-09T19:31:34.423Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-10T01:09:18.829Z"
+  },
+  "__v": 0,
+  "token": "dc9b5dcd-867c-11ef-842e-4ae77f1f7479"
+},
+{
+  "_id": {
+    "$oid": "6707300944196f85d1ea88fa"
+  },
+  "order_code": "",
+  "cancelOrder": false,
+  "orderItems": [
+    {
+      "name": "iPhone XR 128GB",
+      "qty": "1",
+      "image": "https://cdn.tgdd.vn/Products/Images/42/191483/iphone-xr-128gb-600x600.jpg",
+      "salePrice": 11000000,
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce4e"
+      }
+    },
+    {
+      "name": "iPhone SE 64GB ",
+      "qty": "1",
+      "image": "https://cdn.tgdd.vn/Products/Images/42/230410/iphone-se-2020-trang-600x600-600x600.jpg",
+      "salePrice": 11000000,
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce6a"
+      }
+    },
+    {
+      "name": "iPhone 12 mini 128GB",
+      "qty": "1",
+      "image": "https://cdn.tgdd.vn/Products/Images/42/228741/iphone-mini-do-new-600x600-600x600.jpg",
+      "salePrice": 15000000,
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce6e"
+      }
+    },
+    {
+      "name": "iPhone 12 Pro Max 128GB",
+      "qty": "1",
+      "image": "https://cdn.tgdd.vn/Products/Images/42/213033/iphone-12-pro-max-xanh-duong-new-600x600-600x600.jpg",
+      "salePrice": 30000000,
+      "_id": {
+        "$oid": "6702a2f3071bfb8491b5ce4c"
+      }
+    }
+  ],
+  "shippingAddress": {
+    "province": "Hồ Chí Minh",
+    "district": "Quận / Huyện",
+    "ward": "Phường / Xã",
+    "detail": "Ha Noi",
+    "name": "Ngon",
+    "phone": "0988888888"
+  },
+  "paymentMethod": "payOnline",
+  "name": "nguyenxuanchinh20033@gmail.com",
+  "status": "pendding",
+  "totalPrice": 67000000,
+  "user": {
+    "$oid": "6706c9a1f16c8cb32c2892ca"
+  },
+  "createdAt": {
+    "$date": "2024-10-10T01:38:17.070Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-10T01:38:17.070Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67096252c9bc2cc88d6e13b3"
+  },
+  "order_code": "",
+  "cancelOrder": false,
+  "orderItems": [],
+  "shippingAddress": {
+    "province": "",
+    "district": "",
+    "ward": "",
+    "detail": "",
+    "name": "",
+    "phone": ""
+  },
+  "paymentMethod": "payment",
+  "status": "pendding",
+  "createdAt": {
+    "$date": "2024-10-11T17:37:22.518Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-11T17:37:22.518Z"
+  },
+  "__v": 0
+}]

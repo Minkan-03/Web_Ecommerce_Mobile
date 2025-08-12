@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+}
+
+#carousel {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.carousel {
+    width: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.carousel-center {
+    width: 100%;
+    position: relative;
+}
+
+.carousel-center-slide {
+    position: relative;
+    overflow: hidden;
+}
+
+.carousel-center-slide img {
+    width: 100%;
+    height: auto;
+}
+
+.carousel-center-slide:hover .prev,
+.carousel-center-slide:hover .next {
+    opacity: 1;
+}
+
+.carousel-center-move {
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    z-index: 2;
+}
+
+.prev,
+.next {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    opacity: 0;
+}
+
+.slick-dots {
+    position: absolute;
+    bottom: 20px !important;
+    z-index: 2;
+    display: flex !important;
+    justify-content: center;
+    width: 100%;
+}
+
+.slick-dots li {
+    margin: 0 5px;
+    width: 12px !important;
+    height: 12px !important;
+}
+
+.custom-dot {
+    width: 12px !important;
+    height: 12px !important;
+    background-color: #777 !important;
+    border-radius: 50% !important;
+    transition: all 0.3s ease;
+    display: block;
+    border: 2px solid transparent;
+}
+
+.slick-active .custom-dot {
+    background-color: #777 !important;
+    border: 2px solid #2e89ff !important;
+    transform: scale(1.2);
+}
+
+.custom-dot:hover {
+    border: 2px solid #2e89ff !important;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 800px) {
+    #carousel {
+        margin-top: 0;
+    }
+    
+    .carousel {
+        width: 100%;
+        padding: 0;
+    }
+
+    .prev,
+    .next {
+        width: 30px;
+        height: 30px;
+    }
+
+    .slick-dots {
+        bottom: 10px !important;
+    }
+
+    .slick-dots li {
+        width: 10px !important;
+        height: 10px !important;
+    }
+
+    .custom-dot {
+        width: 10px !important;
+        height: 10px !important;
+    }
+}

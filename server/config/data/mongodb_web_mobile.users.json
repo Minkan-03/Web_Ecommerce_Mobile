@@ -1,0 +1,18 @@
+[{
+  "_id": {
+    "$oid": "6706c9a1f16c8cb32c2892ca"
+  },
+  "name": "nguyenxuanchinh20033@gmail.com",
+  "email": "nguyenxuanchinh20033@gmail.com",
+  "password": "nguyenxuanchinh20033@gmail.com",
+  "address": "",
+  "phone": "",
+  "isAdmin": false,
+  "createdAt": {
+    "$date": "2024-10-09T18:21:21.788Z"
+  },
+  "updatedAt": {
+    "$date": "2024-10-09T18:21:21.788Z"
+  },
+  "__v": 0
+}]

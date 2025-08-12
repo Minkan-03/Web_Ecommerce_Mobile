@@ -1,0 +1,101 @@
+
+.login-page{
+    position: absolute;
+    width: 500px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,10%);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 1rem;
+}
+.form-login{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    width: 100%;
+    height: 100%;
+}
+.login-page input{
+    width: 100%;
+    outline: none;
+    border: 1px solid #eee;
+    padding: .8rem 1.5rem;
+    margin: 1rem;
+    font-size: 15px;width: 100%;
+    outline: none;
+    border: 2px solid #ccc; /* Đổi độ dày viền thành 2px và màu đậm hơn */
+    padding: .8rem 1.5rem;
+    margin: 1rem;
+    font-size: 15px;
+    border-radius: 8px; /* Bo góc */
+    transition: border-color 0.3s ease; /* Hiệu ứng chuyển màu viền khi focus */
+}
+
+.login-page input[type="submit"] {
+    background: #d70018;
+    color: white;
+    max-width: 250px;
+
+    cursor: pointer;
+}
+
+
+@media screen and (max-width: 800px){
+    #login{
+        padding: 1rem;
+    }
+    .login-page{
+        position: relative;
+        width: 100%;
+        padding: 1rem;
+    }
+    .form-order{
+        padding: 1rem;
+    }
+    .login-page input, textarea{
+        margin: 8px 0;
+    }
+    .login-page textarea{
+        margin:10px 0;
+    }
+}
+@media screen and (max-width: 500px){
+    .form-login input{
+        font-size: 16px;
+    }
+}
+
+.login-page input {
+    width: 100%;
+    outline: none;
+    border: 1px solid #eee;
+    padding: .8rem 1.5rem;
+    margin: 1rem;
+    font-size: 15px;
+    border-radius: 8px; /* Thêm bo góc */
+    transition: border-color 0.3s ease; /* Thêm hiệu ứng chuyển màu viền */
+}
+
+.login-page input:focus {
+    border-color: #d70018; /* Đổi màu viền khi focus */
+}
+
+.login-page input[type="submit"] {
+    background: #777;
+    color: white;
+    max-width: 250px;
+    cursor: pointer;
+    border-radius: 8px; /* Thêm bo góc */
+    transition: background 0.3s ease; /* Thêm hiệu ứng chuyển màu nền khi hover */
+}
+
+.login-page input[type="submit"]:hover {
+    background: #444; /* Đổi màu nền khi hover */
+}
